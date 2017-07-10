@@ -23,8 +23,8 @@ A Coordinate is an x and y pair in a coordinate system
 Road-Link is a connection between a Road and the next Road in the Network i.e., links the end of a road to the begin of the next road.
 ## Network-Road-Links
 Network-Road-Links is a list of all the Road-Links found in a Network.     
-Driver
-##  State-of-Mind is the driver’s state of mind characterized by a number between 0 and 1. i.e., distracted to alert (0.0 to 1.0) . 
+## Driver
+* State-of-Mind is the driver’s state of mind characterized by a number between 0 and 1. i.e., distracted to alert (0.0 to 1.0) . 
 ## Velocity
 Velocity is the distance travelled along a road-segment for the duration of one frame of the animation i.e., 1/60th of a second.
 Vx is velocity in the x direction
