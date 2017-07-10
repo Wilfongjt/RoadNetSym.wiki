@@ -9,17 +9,17 @@ RoadNet simulates an active network of cars.
 
 # Definitions
 *Road Network*
-Network is a collection of Roads
-Road
-Road is an ordered list of Segments.  Segments are order from starting point to ending point of the next segment.   
-Road-List-Index is a collection of indices linking this road to one or more other Roads
-Segment
-Segment is a starting Coordinate and an ending Coordinate i.e., a vector
-Occupied is the state having a car on or recently on this segment of road.
-Traffic-Speed is the speed of the car occupying this road segment
-Coordinate
+*Network is a collection of Roads
+*Road*
+*Road is an ordered list of Segments.  Segments are order from starting point to ending point of the next segment.   
+*Road-List-Index is a collection of indices linking this road to one or more other Roads
+*Segment*
+*Segment is a starting Coordinate and an ending Coordinate i.e., a vector
+*Occupied is the state having a car on or recently on this segment of road.
+*Traffic-Speed is the speed of the car occupying this road segment
+*Coordinate*
 A Coordinate is an x and y pair in a coordinate system
-Road-Link
+*Road-Link*
 Road-Link is a connection between a Road and the next Road in the Network i.e., links the end of a road to the begin of the next road.
 Network-Road-Links
 Network-Road-Links is a list of all the Road-Links found in a Network.     
@@ -47,4 +47,3 @@ Psychological-Speed is the speed derived from the Driver’s State-of-Mind and t
 Traffic-Speed is the speed of the Car immediately in front of this Car.
 Velocity
 The expected distance to travel along the Current-Segment at this Car’s current-speed.
-
