@@ -8,7 +8,7 @@ RoadNet simulates an active network of cars.
 * Coordinate built from an x,y pair
 
 # Definitions
-*Road Network*
+* Road Network *
 * Network is a collection of Roads
 *Road*
 * Road is an ordered list of Segments.  Segments are order from starting point to ending point of the next segment.   
